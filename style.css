@@ -1,0 +1,271 @@
+   * {
+       margin: 0;
+       padding: 0;
+       box-sizing: border-box;
+       font-family: "Poppins", sans-serif;
+   }
+
+   body {
+       background-image: linear-gradient(black ,rgb(77, 76, 76));
+   }
+
+   /* NAVBAR */
+   .nav {
+       background-color: rgb(26, 26, 26);
+       padding: 5px 8px;
+       position: relative;
+   }
+
+   nav ul {
+       display: flex;
+       align-items: center;
+       justify-content: space-between;
+       /* IMPORTANT */
+       list-style: none;
+       font-weight: bold;
+
+   }
+
+   .logo {
+       padding-left: 30px;
+       color: #ffcd00;
+       font-size: 38px;
+       font-weight: bold;
+   }
+
+   .menu {
+       font-weight: bold;
+       display: flex;
+       gap: 2rem;
+       padding-right: 20px;
+   }
+
+   nav ul li a {
+       font-weight: 200;
+       text-decoration: none;
+       color: white;
+       font-weight: 500;
+       transition: 0.3s;
+   }
+
+   nav ul li a:hover {
+       color:#ffcd00;
+       text-shadow: #ffcd00;
+       transition: 0.3s ease-in-out;
+   }
+
+   .conatiner {
+    padding-top: 3rem;
+       padding-left: 10rem;
+       text-align: left;
+       color: white;
+       font-size: 30px;
+   }
+
+   .conatiner h3 .head{
+       color: #fca311;
+       font-size: 50px;
+       font-weight: bolder;
+   }
+
+   span {
+       color: rgb(77, 249, 77);
+       font-size: 40px;
+   }
+
+   p {
+       font-size: 17px;
+   }
+   h3{
+    padding-bottom: 5px;
+   }
+
+   a.btn {
+       padding: 8px 12px;
+       background-color: #ffcd00;
+       color: black;
+       border: none;
+       text-decoration: none;
+       border-radius: 4rem;
+       font-weight: bold;
+       padding: 8px 16px;
+       font-size: 19px;
+       cursor: pointer;
+       transition: 0.5s ease-in-out;
+   }
+
+   a.btn:hover {
+       background-color: transparent;
+       color: #ffcd00;
+       border: 1px solid #ffcd00;
+   }
+
+   .social-icons a i {
+       display: inline-flex;
+       justify-content: center;
+       align-items: center;
+       width: 40px;
+       height: 40px;
+       border: 2px solid #ffcd00;
+       border-radius: 50%;
+       color: #ffcd00;
+       margin-right: 10px;
+       transition: 0.3s;
+   }
+
+   .social-icons a i:hover {
+       background: #ffcd00;
+       color: black;
+       box-shadow: 0 0 10px #ffcd00;
+   }
+
+   .hero-actions {
+       display: flex;
+       align-items: center;
+       gap: 20px;
+       /* space between button & icons */
+       margin-top: 20px;
+   }
+   .aboutme{
+    font-size: 15px;
+    padding-left: 7rem;
+    padding-right: 7rem;
+   }
+  .aboutme p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    color: white;
+  }
+  .aboutme h1{
+    padding-top: 3rem;
+    color: #ffcd00;
+   font-family: "Poppins" sans-serif;
+  }
+  .aboutme .line{
+    margin: 10px;
+    color: #ffcd00;
+  }
+  .education i{
+    font-size: 40px;
+    color: #ffcd00;
+  }
+  .contact i{
+    font-size: 34px;
+    color: #ffcd00;
+   
+  }
+  h4{
+    color: #fca311;
+    font-size: 30px;
+  }
+.aboutme ul{
+    color: white;
+    padding-left: 4rem;
+    font-width: bold;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.education{
+    gap: 1rem;
+    display: flex;
+}
+.contact{
+    padding-left: 20rem;
+}
+.about-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 50px;
+}
+
+.about-bottom {
+    display: flex;
+    gap: 50px;
+}
+
+/* dono columns */
+.education, .contact {
+    width: 50%;
+}
+
+/* IMPORTANT: education ke andar flex mat lagana */
+.education {
+    display: block; 
+    padding-left: 3rem; /* ensure normal flow */
+}
+
+/* list proper rahe */
+.education ul {
+    padding-left: 20px;
+    margin-top: 10px;
+}
+  .projects {
+    padding: 40px;
+    color: white;
+}
+
+.projects h2 {
+    margin-bottom: 20px;
+}
+
+/* container */
+.project-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* cards */
+.project-card {
+    padding-top: 3rem;
+    width: 260px;
+    background: #1a1a1a;
+    padding: 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 15px #ffcd00;
+}
+
+/* button */
+.btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 15px;
+    background: cyan;
+    color: black;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.projects i{
+
+    font-size: 34px;
+    color: #ffcd00;
+}
+html{
+    scroll-behavior: smooth;
+}
+.left{
+    justify-content: left;
+    max-width: 60%;
+    background-color: red;
+}
+.right{
+    background-color: white;
+    max-width: 20%;
+    min-height: 20%;
+    float: right;
+    margin-right: 180px;
+    border-radius: 200vh;
+    border: 3px solid #fca311;
+    box-shadow: 0 0 10px #fca311, 
+                0 0 20px #fca311, 
+                0 0 30px #fca311;
+      animation: glow 2s infinite;
+
+}
+   
